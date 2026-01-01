@@ -1,0 +1,8 @@
+{
+  "name": "AI Academy - Kelajak Ta'limi",
+  "description": "Zamonaviy o'quv markazi uchun Sun'iy Intellekt va Dasturlash yo'nalishidagi innovatsion veb-sayt",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
